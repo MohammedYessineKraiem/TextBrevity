@@ -19,5 +19,3 @@ streamlit run app.py
 - DistilBERT for sentiment analysis
 ```
 
-### **.gitignore**
-```
